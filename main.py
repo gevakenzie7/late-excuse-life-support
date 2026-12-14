@@ -53,6 +53,7 @@ LINE = "My mom told my boss I was on life support — my phone was charging."
 
 
 def main():
+    assert 1 <= len(LINE) <= 200 and "\n" not in LINE
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
